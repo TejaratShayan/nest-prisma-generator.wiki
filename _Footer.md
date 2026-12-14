@@ -1,0 +1,1 @@
+[npm](https://www.npmjs.com/package/@nest-infra/prisma-generator) · [Source](https://github.com/TejaratShayan/nest-prisma-generator) · [Issues](https://github.com/TejaratShayan/nest-prisma-generator/issues) · MIT · v0.1.2
